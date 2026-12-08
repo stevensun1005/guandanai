@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "timezone": "America/Toronto",
+  "authorization": {
+    "authorizedAt": "2026-12-08T17:07:17.794Z",
+    "requestedDeadlineLocal": "2026-12-11T12:00:00-05:00",
+    "authority": "owner-request",
+    "ownerInstruction": "继续训练 到周五中午十二点",
+    "originalPlannedEnd": "2026-11-08T03:11:40.256Z",
+    "previousPlannedEnd": "2026-11-27T17:00:00.000Z",
+    "resumedFromStep": 1224281,
+    "previousFinalIndex": 5170
+  },
+  "trainingCommit": "af2a6835f9dde38c16a8465eb53cbfacfa9e1f52",
+  "checkpoint": {
+    "checkedAt": "2026-12-08T17:07:17.6153696+00:00",
+    "checkpoint": {
+      "step": 1224281,
+      "used": 3917699200,
+      "optimizerStates": 16,
+      "cursors": 5,
+      "device": "NVIDIA GeForce RTX 4070"
+    },
+    "verifiedStateSHA256": "df150a4d79e708b53422620ce47ae2b14341c7b25f886357981cc6d75590f2b9",
+    "configSHA256": "913cbc1bd45c8cdd5c9b334bd6d5f9c4c272a6bdf86ffcfd01b4932e0e46b089",
+    "previousWindowSHA256": "5773f6fff0a9192d2ac2dd5d9b42fc5bdbecb63940f3247f07df0cb50bc505db",
+    "previousStopSHA256": "0f8dac00c2ba80704154c7d279d12ee8ed94df067b0deda540ca7f33917b3270",
+    "previousStopAt": "2026-11-27T17:00:00.0802680Z"
+  },
+  "launch": {
+    "triggeredAt": "2026-12-08T17:07:18.7112546+00:00",
+    "resumeStep": 1224281,
+    "deadline": "2026-12-11T17:00:00.0000000Z",
+    "configSHA256": "913cbc1bd45c8cdd5c9b334bd6d5f9c4c272a6bdf86ffcfd01b4932e0e46b089",
+    "windowSHA256": "54f277ea0933437c17456392cf181957780248c9950cc93533c6d40ce7303a22",
+    "scheduleSHA256": "00e30bd69a20c8f79c506b089b6b2d72d6077a480076c2664cd71abd80db1f56",
+    "gitBin": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1205-1369-0_26.1205.1369.0_x64__3k8sg7r9htsxt\\dependencies\\native\\git\\cmd"
+  },
+  "verifiedLive": {
+    "samples": [
+      {
+        "at": "2026-12-08T17:08:54.1832624+00:00",
+        "learner": {
+          "step": 1224347,
+          "usedSamples": 3917910400,
+          "loss": 3.086436619758606,
+          "updatesPerSecond": 0.8175855304206845,
+          "device": "cuda",
+          "deviceName": "NVIDIA GeForce RTX 4070",
+          "torch": "2.11.0+cu128",
+          "precision": "FP32",
+          "objective": "adp",
+          "updatedAt": 1796749731.30424,
+          "error": null,
+          "pid": 32640,
+          "indexedShards": 4,
+          "pauseSampling": false
+        },
+        "inference": {
+          "pid": 49956,
+          "device": "cuda",
+          "requests": 221501,
+          "batches": 8938,
+          "maxBatch": 32,
+          "error": null,
+          "batchWaitMilliseconds": 26254.908300936222,
+          "computeMilliseconds": 34748.18240525201,
+          "ready": true,
+          "updatedAt": 1796749731.294237,
+          "averageBatch": 24.781942268963974,
+          "requestsPerSecond": 2530.199779928208
+        },
+        "watchdog": {
+          "pid": 3680,
+          "run": "C:\\guandan-sampler\\work\\guanzero\\guanzero-adp-io48",
+          "runtime": "C:\\guandan-sampler\\work\\guanzero-io48-runtime",
+          "commit": "af2a6835f9dde38c16a8465eb53cbfacfa9e1f52",
+          "plannedEnd": "2026-12-11T17:00:00.000Z",
+          "restarts": 1,
+          "phase": "healthy",
+          "step": 1224339,
+          "supervisorPid": 70960,
+          "updatedAt": "2026-12-08T17:08:41.221Z",
+          "error": null,
+          "resumedFromStep": 1224281,
+          "lastRestartAt": "2026-12-08T17:07:21.698Z"
+        },
+        "actorProcesses": 32,
+        "freshActors": 32,
+        "supervisorPid": 70960,
+        "taskState": "Running",
+        "awakeHelpers": [
+          12408,
+          36040
+        ]
+      },
+      {
+        "at": "2026-12-08T17:09:03.3322399+00:00",
+        "learner": {
+          "step": 1224356,
+          "usedSamples": 3917939200,
+          "loss": 3.0898531651496888,
+          "updatesPerSecond": 0.8259820272122839,
+          "device": "cuda",
+          "deviceName": "NVIDIA GeForce RTX 4070",
+          "torch": "2.11.0+cu128",
+          "precision": "FP32",
+          "objective": "adp",
+          "updatedAt": 1796749741.3797727,
+          "error": null,
+          "pid": 32640,
+          "indexedShards": 5,
+          "pauseSampling": false
+        },
+        "inference": {
+          "pid": 49956,
+          "device": "cuda",
+          "requests": 248167,
+          "batches": 9989,
+          "maxBatch": 32,
+          "error": null,
+          "batchWaitMilliseconds": 29301.550297997892,
+          "computeMilliseconds": 38872.900205431506,
+          "ready": true,
+          "updatedAt": 1796749741.3585727,
+          "averageBatch": 24.844028431274403,
+          "requestsPerSecond": 2542.5064849729256
+        },
+        "watchdog": {
+          "pid": 3680,
+          "run": "C:\\guandan-sampler\\work\\guanzero\\guanzero-adp-io48",
+          "runtime": "C:\\guandan-sampler\\work\\guanzero-io48-runtime",
+          "commit": "af2a6835f9dde38c16a8465eb53cbfacfa9e1f52",
+          "plannedEnd": "2026-12-11T17:00:00.000Z",
+          "restarts": 1,
+          "phase": "healthy",
+          "step": 1224352,
+          "supervisorPid": 70960,
+          "updatedAt": "2026-12-08T17:08:57.041Z",
+          "error": null,
+          "resumedFromStep": 1224281,
+          "lastRestartAt": "2026-12-08T17:07:21.698Z"
+        },
+        "actorProcesses": 32,
+        "freshActors": 32,
+        "supervisorPid": 70960,
+        "taskState": "Running",
+        "awakeHelpers": [
+          12408,
+          36040
+        ]
+      }
+    ],
+    "deadline": "2026-12-11T17:00:00.000Z",
+    "configurationUnchanged": true
+  },
+  "slots": [
+    {
+      "slot": 100,
+      "index": 5171,
+      "final": false,
+      "due": "2026-12-09T01:00:00.000Z"
+    },
+    {
+      "slot": 101,
+      "index": 5172,
+      "final": false,
+      "due": "2026-12-09T13:00:00.000Z"
+    },
+    {
+      "slot": 102,
+      "index": 5173,
+      "final": false,
+      "due": "2026-12-10T01:00:00.000Z"
+    },
+    {
+      "slot": 103,
+      "index": 5174,
+      "final": false,
+      "due": "2026-12-10T13:00:00.000Z"
+    },
+    {
+      "slot": 104,
+      "index": 5175,
+      "final": false,
+      "due": "2026-12-11T01:00:00.000Z"
+    },
+    {
+      "slot": 105,
+      "index": 5176,
+      "final": false,
+      "due": "2026-12-11T13:00:00.000Z"
+    },
+    {
+      "slot": 106,
+      "index": 5180,
+      "final": true,
+      "due": "2026-12-11T17:00:00.000Z"
+    }
+  ],
+  "previousFinal": {
+    "index": 5170,
+    "archiveId": "052",
+    "evidence": "ai/research/evaluation/web-model-052.json"
+  }
+}
