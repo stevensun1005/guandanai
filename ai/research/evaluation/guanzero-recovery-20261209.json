@@ -1,0 +1,157 @@
+{
+  "run": "guanzero-adp-io48",
+  "incident": {
+    "learnerFailedAt": "2026-12-09T01:30:31.2240000+00:00",
+    "stopAt": "2026-12-09T01:30:33.8148614Z",
+    "detail": "Windows denied a shard metadata read in the learner. The supervisor wrote STOP. The inference status replacement also failed during shutdown.",
+    "exactLockHolderVerified": false,
+    "learnerTrace": "~~~~~^^\r\n  File \"C:\\guandan-sampler\\work\\guanzero-io48-runtime\\ai\\guanzero\\training\\learner.py\", line 24, in refresh\r\n    meta = json.loads(file.read_bytes())\r\n                      ~~~~~~~~~~~~~~~^^\r\n  File \"C:\\Users\\Admin\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 777, in read_bytes\r\n    with self.open(mode='rb', buffering=0) as f:\r\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Admin\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\r\n    return io.open(self, mode, buffering, encoding, errors, newline)\r\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nPermissionError: [Errno 13] Permission denied: 'C:\\\\guandan-sampler\\\\work\\\\guanzero\\\\guanzero-adp-io48\\\\shards\\\\a16-1795442939933-aef1f7f9-0590-4755-94cb-8c3673bf6f72.json'\r\nC:\\guandan-sampler\\work\\guanzero-gpu-env\\Lib\\site-packages\\torch\\onnx\\_internal\\torchscript_exporter\\symbolic_opset9.py:4463: UserWarning: Exporting a model to ONNX with a batch_size other than 1, with a variable length with LSTM can cause an error when running the ONNX model with a different batch size. Make sure to save the model with a batch size of 1, or define the initial states (h0/c0) as inputs of the model. \r\n  return _generic_rnn(\r\nC:\\guandan-sampler\\work\\guanzero-gpu-env\\Lib\\site-packages\\torch\\onnx\\_internal\\torchscript_exporter\\symbolic_opset9.py:4463: UserWarning: Exporting a model to ONNX with a batch_size other than 1, with a variable length with LSTM can cause an error when running the ONNX model with a different batch size. Make sure to save the model with a batch size of 1, or define the initial states (h0/c0) as inputs of the model. \r\n  return _generic_rnn(\r\nC:\\guandan-sampler\\work\\guanzero-gpu-env\\Lib\\site-packages\\torch\\onnx\\_internal\\torchscript_exporter\\symbolic_opset9.py:4463: UserWarning: Exporting a model to ONNX with a batch_size other than 1, with a variable length with LSTM can cause an error when running the ONNX model with a different batch size. Make sure to save the model with a batch size of 1, or define the initial states (h0/c0) as inputs of the model. \r\n  return _generic_rnn(\r\nTraceback (most recent call last):\r\n  File \"C:\\guandan-sampler\\work\\guanzero-io48-runtime\\ai\\guanzero\\training\\learner.py\", line 167, in <module>\r\n    run(args)\r\n    ~~~^^^^^^\r\n  File \"C:\\guandan-sampler\\work\\guanzero-io48-runtime\\ai\\guanzero\\training\\learner.py\", line 132, in run\r\n    queue.refresh()\r\n    ~~~~~~~~~~~~~^^\r\n  File \"C:\\guandan-sampler\\work\\guanzero-io48-runtime\\ai\\guanzero\\training\\learner.py\", line 24, in refresh\r\n    meta = json.loads(file.read_bytes())\r\n                      ~~~~~~~~~~~~~~~^^\r\n  File \"C:\\Users\\Admin\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 777, in read_bytes\r\n    with self.open(mode='rb', buffering=0) as f:\r\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Admin\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 771, in open\r\n    return io.open(self, mode, buffering, encoding, errors, newline)\r\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nPermissionError: [Errno 13] Permission denied: 'C:\\\\guandan-sampler\\\\work\\\\guanzero\\\\guanzero-adp-io48\\\\shards\\\\a01-1796779831213-17931d4c-19ab-452d-b306-70b0ceb60e8f.json'\r\nTraceback (most recent call last):\r\n  File \"C:\\guandan-sampler\\work\\guanzero-io48-runtime\\ai\\guanzero\\training\\inference.py\", line 104, in <module>\r\n    asyncio.run(serve(args.run,args.port,args.device,args.batch,args.wait_ms))\r\n    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Admin\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\runners.py\", line 204, in run\r\n    return runner.run(main)\r\n           ~~~~~~~~~~^^^^^^\r\n  File \"C:\\Users\\Admin\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\runners.py\", line 127, in run\r\n    return self._loop.run_until_complete(task)\r\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\r\n  File \"C:\\Users\\Admin\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\base_events.py\", line 719, in run_until_complete\r\n    return future.result()\r\n           ~~~~~~~~~~~~~^^\r\n  File \"C:\\guandan-sampler\\work\\guanzero-io48-runtime\\ai\\guanzero\\training\\inference.py\", line 92, in serve\r\n    while not (root/'STOP').exists():status();await asyncio.sleep(1)\r\n                                     ~~~~~~^^\r\n  File \"C:\\guandan-sampler\\work\\guanzero-io48-runtime\\ai\\guanzero\\training\\inference.py\", line 35, in status\r\n    atomic_json(folder/'status.json',stats)\r\n    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\guandan-sampler\\work\\guanzero-io48-runtime\\ai\\guanzero\\training\\model.py\", line 44, in atomic_json\r\n    replace_atomic(temporary,file)\r\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\r\n  File \"C:\\guandan-sampler\\work\\guanzero-io48-runtime\\ai\\guanzero\\training\\model.py\", line 34, in replace_atomic\r\n    os.replace(temporary, file)\r\n    ~~~~~~~~~~^^^^^^^^^^^^^^^^^\r\nPermissionError: [WinError 5] �ܾ����ʡ�: 'C:\\\\guandan-sampler\\\\work\\\\guanzero\\\\guanzero-adp-io48\\\\inference\\\\status.json.49956.tmp' -> 'C:\\\\guandan-sampler\\\\work\\\\guanzero\\\\guanzero-adp-io48\\\\inference\\\\status.json'"
+  },
+  "authorization": {
+    "request": "确认恢复，从1251808步继续训练到周五中午12点",
+    "resumeStep": 1251808,
+    "deadlineUtc": "2026-12-11T17:00:00.000Z",
+    "timezone": "America/Toronto",
+    "scope": "This incident only"
+  },
+  "archiveDirectory": "work/guanzero/recovery-io48/20261209-shard-read-1251808",
+  "preflight": {
+    "checkedAt": "2026-12-09T05:24:38.9434988+00:00",
+    "ownerInstruction": "确认恢复，从1251808步继续训练到周五中午12点",
+    "deadline": "2026-12-11T17:00:00.000Z",
+    "commit": "af2a6835f9dde38c16a8465eb53cbfacfa9e1f52",
+    "failure": {
+      "step": 1251808,
+      "usedSamples": 4005785600,
+      "loss": 3.029593188762665,
+      "updatesPerSecond": 0.9120719293802386,
+      "device": "cuda",
+      "deviceName": "NVIDIA GeForce RTX 4070",
+      "torch": "2.11.0+cu128",
+      "precision": "FP32",
+      "objective": "adp",
+      "updatedAt": 1796779831.2235932,
+      "error": "[Errno 13] Permission denied: 'C:\\\\guandan-sampler\\\\work\\\\guanzero\\\\guanzero-adp-io48\\\\shards\\\\a01-1796779831213-17931d4c-19ab-452d-b306-70b0ceb60e8f.json'",
+      "pid": 32640,
+      "indexedShards": 5,
+      "pauseSampling": false
+    },
+    "fileSHA256": {
+      "config.json": "913cbc1bd45c8cdd5c9b334bd6d5f9c4c272a6bdf86ffcfd01b4932e0e46b089",
+      "models/latest.json": "efd2d7df40fefb2268791c3a92315f731a72063cf9dc5d3a421c2756f6b46ea1",
+      "STOP": "0f8dac00c2ba80704154c7d279d12ee8ed94df067b0deda540ca7f33917b3270",
+      "learner/status.json": "9baa4e85711b7cc292f7a543cc939d5a44bdde01c5a37366e1f665bb72ec926b",
+      "window.json": "54f277ea0933437c17456392cf181957780248c9950cc93533c6d40ce7303a22",
+      "learner/state.pt": "0ab87d018cbfed3fe8bed2ee14af5895de46cfd50d404e267d5f9a5848501faf"
+    },
+    "verified": {
+      "step": 1251808,
+      "used": 4005785600,
+      "modelTensors": 16,
+      "optimizerStates": 16,
+      "cursors": 5,
+      "checkedReads": 40,
+      "shardRows": 870,
+      "device": "NVIDIA GeForce RTX 4070"
+    }
+  },
+  "initializeWithoutUpdates": {
+    "status": {
+      "step": 1251808,
+      "usedSamples": 4005785600,
+      "loss": 3.029593188762665,
+      "updatesPerSecond": 0.0,
+      "device": "cuda",
+      "deviceName": "NVIDIA GeForce RTX 4070",
+      "torch": "2.11.0+cu128",
+      "precision": "FP32",
+      "objective": "adp",
+      "updatedAt": 1796793882.1670163,
+      "error": null,
+      "pid": 47212,
+      "indexedShards": 18,
+      "pauseSampling": false
+    },
+    "model": {
+      "file": "model-000001251808.onnx",
+      "version": 1251808,
+      "updatedAt": 1796793882.1652474
+    },
+    "modelSHA256": "f4f677e1cca4c3e8aee5d4b712bf31263a3b5fef52ca977d018268d33c67833b",
+    "zeroOptimizerUpdates": true
+  },
+  "watchdogStart": {
+    "triggeredAt": "2026-12-09T05:24:42.7870687+00:00",
+    "resumeStep": 1251808,
+    "deadline": "2026-12-11T17:00:00.000Z",
+    "backup": "C:\\guandan-sampler\\work\\guanzero/recovery-io48/20261209-shard-read-1251808"
+  },
+  "live": {
+    "samples": [
+      {
+        "at": "2026-12-09T05:27:00.0504970Z",
+        "learnerStep": 1251924,
+        "usedSamples": 4006156800,
+        "device": "cuda",
+        "deviceName": "NVIDIA GeForce RTX 4070",
+        "learnerPid": 70120,
+        "inferencePid": 56560,
+        "inferenceRequests": 368936,
+        "watchdogPid": 65804,
+        "watchdogPhase": "healthy",
+        "supervisorPid": 23864,
+        "liveSupervisors": 1,
+        "actorProcesses": 32,
+        "freshActorFiles": 32,
+        "updatesPerSecond": 0.8982411965789969
+      },
+      {
+        "at": "2026-12-09T05:27:09.6236703Z",
+        "learnerStep": 1251932,
+        "usedSamples": 4006182400,
+        "device": "cuda",
+        "deviceName": "NVIDIA GeForce RTX 4070",
+        "learnerPid": 70120,
+        "inferencePid": 56560,
+        "inferenceRequests": 398590,
+        "watchdogPid": 65804,
+        "watchdogPhase": "healthy",
+        "supervisorPid": 23864,
+        "liveSupervisors": 1,
+        "actorProcesses": 32,
+        "freshActorFiles": 32,
+        "updatesPerSecond": 0.8982326565484459
+      }
+    ],
+    "sameConfigAndWindowSHA256": true,
+    "stopPresent": false,
+    "holdAwakePid": 99508,
+    "holdAwakeProcessChain": [
+      99508,
+      46252
+    ],
+    "deadline": "2026-12-11T17:00:00Z",
+    "dashboardHttpStatus": 200,
+    "dashboardFields": [
+      "window",
+      "now",
+      "counts",
+      "stages",
+      "orchestrators",
+      "markers",
+      "machine",
+      "readAt"
+    ]
+  },
+  "evaluationCalendar": {
+    "ordinaryLocalTimes": [
+      "08:00",
+      "20:00"
+    ],
+    "completedSlot": 5171,
+    "nextSlot": 5172,
+    "finalSlot": 5180,
+    "existingWebArchive": "053",
+    "existingDeploymentRecord": "web-model-053.json"
+  }
+}
