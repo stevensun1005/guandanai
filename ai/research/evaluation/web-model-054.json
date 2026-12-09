@@ -378,5 +378,53 @@
     "ai/research/evaluation/guanzero-1277746-development-v4-reason.json"
   ],
   "planArchive": "ai/research/evaluation/guanzero-1277746-development-v4-plan.json",
-  "defaultChoice": "029"
+  "defaultChoice": "029",
+  "deployment": {
+    "status": "success",
+    "workflow": "https://github.com/stevensun1005/guandanai/actions/runs/48334958979",
+    "commit": "2ee0747432d1df67f8cca2a10851d48b1503a8d4",
+    "verifiedAt": "2026-12-09T15:28:08.691Z",
+    "publicURL": "https://stevensun1005.github.io/guandanai/models/bot-054.onnx",
+    "publicSHA256": "8c93987cd90f972472ddbba93116450f001c40664f08c990925f7861941839b2",
+    "bytes": 6346014,
+    "model": "054",
+    "version": "model-000001277746",
+    "step": 1277746,
+    "liveBrowser": {
+      "menu": [
+        [
+          "clint-rule",
+          "Clint规则机器人"
+        ],
+        [
+          "054",
+          "guanzero-adp-io48-1277746"
+        ],
+        [
+          "029",
+          "danMCai-v000061013"
+        ]
+      ],
+      "defaults": [
+        "029",
+        "029",
+        "029",
+        "029"
+      ]
+    },
+    "archivedGitBytesVerified": [
+      "ai/research/evaluation/guanzero-1277746-development-v4-plan.json",
+      "ai/research/evaluation/guanzero-1277746-development-v4-champion.json",
+      "ai/research/evaluation/guanzero-1277746-development-v4-reason.json"
+    ],
+    "trainingConfigUnchanged": true,
+    "trainingWindowUnchanged": true,
+    "publicRelease": {
+      "url": "https://github.com/stevensun1005/guandanai/releases/download/web-model-054/bot-054.onnx",
+      "sha256": "8c93987cd90f972472ddbba93116450f001c40664f08c990925f7861941839b2",
+      "bytes": 6346014,
+      "verifiedAt": "2026-12-09T15:19:46.401Z"
+    },
+    "attempt": 1
+  }
 }
