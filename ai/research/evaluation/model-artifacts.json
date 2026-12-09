@@ -4253,6 +4253,18 @@
           "step": 1250274,
           "registeredAt": "2026-12-09T02:24:00.622Z"
         }
+      },
+      {
+        "id": "054",
+        "sha256": "8c93987cd90f972472ddbba93116450f001c40664f08c990925f7861941839b2",
+        "download": "https://github.com/stevensun1005/guandanai/releases/download/web-model-054/bot-054.onnx",
+        "source": {
+          "run": "guanzero-adp-io48",
+          "version": "model-000001277746",
+          "status": "experimental-not-heldout-accepted",
+          "step": 1277746,
+          "registeredAt": "2026-12-09T15:19:35.323Z"
+        }
       }
     ]
   },
@@ -8064,6 +8076,110 @@
         "searchesOver3s": 171,
         "searchesOver10s": 71,
         "searchesOver30s": 15
+      }
+    },
+    {
+      "file": "ai/research/evaluation/guanzero-1277746-development-v4-champion.json",
+      "opponent": "champion",
+      "reportSHA256": "4fee51340488cc855d1740e420a29903f8a976e4b655b425a37f5fdc878b9be9",
+      "protocolSHA256": "cf81d108c516cd31736438330445ecfe9358b89e23af46f3780c321f837c3ab2",
+      "completedAt": "2026-12-09T13:26:52.852Z",
+      "opponentPanel": "champion-reason-v4",
+      "pairs": 250,
+      "matches": 500,
+      "seedStart": 4217200000,
+      "seedEnd": 4217200249,
+      "modelSHA256": "8c93987cd90f972472ddbba93116450f001c40664f08c990925f7861941839b2",
+      "metrics": {
+        "matches": 500,
+        "wins": 310,
+        "losses": 133,
+        "draws": 57,
+        "matchWinRate": 0.62,
+        "matchScore": 0.677,
+        "rounds": 5568,
+        "roundWins": 2945,
+        "roundWinRate": 0.5289152298850575,
+        "averageUpgradePoints": 0.3144755747126437,
+        "confidence95": {
+          "matchWinRate": [
+            0.582,
+            0.658
+          ],
+          "matchScore": [
+            0.643,
+            0.713
+          ],
+          "roundWinRate": [
+            0.5142399430402278,
+            0.5433682688832671
+          ],
+          "averageUpgradePoints": [
+            0.2465925394548063,
+            0.38019227280972245
+          ]
+        }
+      }
+    },
+    {
+      "file": "ai/research/evaluation/guanzero-1277746-development-v4-reason.json",
+      "opponent": "reason",
+      "reportSHA256": "d18922492f26cd2dbf11f5a5ac6215cd8903866302e701270ebfb8ad66904444",
+      "protocolSHA256": "31fb83f13285a0d3248f21548ce8ae6d9deeaee73243ad7301a7aeb273850b5a",
+      "completedAt": "2026-12-09T15:19:25.368Z",
+      "opponentPanel": "champion-reason-v4",
+      "pairs": 100,
+      "matches": 200,
+      "seedStart": 4217200000,
+      "seedEnd": 4217200099,
+      "modelSHA256": "8c93987cd90f972472ddbba93116450f001c40664f08c990925f7861941839b2",
+      "metrics": {
+        "matches": 200,
+        "wins": 129,
+        "losses": 52,
+        "draws": 19,
+        "matchWinRate": 0.645,
+        "matchScore": 0.6925,
+        "rounds": 2283,
+        "roundWins": 1263,
+        "roundWinRate": 0.5532194480946123,
+        "averageUpgradePoints": 0.31362242663162504,
+        "confidence95": {
+          "matchWinRate": [
+            0.575,
+            0.71
+          ],
+          "matchScore": [
+            0.6325,
+            0.75
+          ],
+          "roundWinRate": [
+            0.5319894829097284,
+            0.5719252498913516
+          ],
+          "averageUpgradePoints": [
+            0.22168568920105355,
+            0.3992214532871972
+          ]
+        }
+      },
+      "searchStats": {
+        "decisions": 91850,
+        "forced": 27650,
+        "baseOnly": 47353,
+        "midgame": 11591,
+        "endgame": 5256,
+        "minWorldsFallback": 9,
+        "budgetFallback": 15,
+        "knownCardsFallback": 0,
+        "changedFromChampion": 2944,
+        "inferences": 5101083,
+        "searchMs": 7550893.667399994,
+        "solverDeadlineCapped": 35,
+        "maxSearchMs": 50011.347800000105,
+        "searchesOver3s": 265,
+        "searchesOver10s": 97,
+        "searchesOver30s": 36
       }
     }
   ],
