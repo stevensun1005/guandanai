@@ -4674,3 +4674,41 @@ Toronto12月9日20:00/index5173按新续训日历冻结，此后只使用同一�
 发布归档055无胜率门槛，计划、两份报告、原生/WASM、Release贯通同一SHA。Chrome WASM16局面/49数值最大绝对误差8.344650268554688e-7、动作不一致0；Node501通过/36跳过、相关Python9项、格式/构建及本地真实菜单默认通过。当前底座defaultId=029、实际defaultChoice=029，GuanZero只轮换其自身菜单项。本批冻结时训练处于原配方续训中，截止为周五12:00。实际部署另见[发布回执](evaluation/web-model-055.json)。
 
 1317080实际部署确认：[Pages工作流](https://github.com/stevensun1005/guandanai/actions/runs/48463733453)成功，线上Chrome实见 `guanzero-adp-io48-1317080`、3项菜单和四席029默认。公网bot-055.onnx为6346014字节，完整SHA `bfd0c77b6f1b68b399db875cd54559d4f987aead6f17f5599d918a324da7657a` 与本批冻结计划、两组完整报告、原生/WASM及不可变Release一致。3份Git原始证据逐字节SHA核验通过；已核对续训配置及周五固定截止文件的完整SHA。
+
+### 网页模型 model-000001356440（归档 056） · 2026-12-10T14:56:33.942Z
+
+归档完整导出 `guanzero-adp-io48/model-000001356440`，SHA-256 为 `0df168343b78843caf3fb5732c639702f003f38830bd0c72003a76c802b8b063`。网页默认编号为 **029**；启用冠军菜单时，归档新检查点不会自动替换冠军。本发布未新增独立评测比赛，不代表棋力验收或胜率提高。既有开发评测仍按第 11 节保留。[发布证据](evaluation/web-model-056.json)。
+
+### 周四08:00开发评测与同权重发布：guanzero-adp-io48-1356440
+
+Toronto12月10日08:00/index5174按新续训日历冻结，此后只使用同一完整ONNX SHA `0df168343b78843caf3fb5732c639702f003f38830bd0c72003a76c802b8b063`。冠军029原网络与旧reason9001分开：reason仍用017/accept330＋原推断v1＋50秒搜索，纯网络对手为029/gate1，独立 `reason-base.onnx` 和各自的真实accept/完整SHA均核验。没有把9001改底座、把旧成绩转给029，也没有采用更新的latest。新源指纹b60766f仅用于本批reason；普通029评分沿用af2a683评测基线。
+
+| 对手              | 完整场 |  胜 |  负 |  平 | 每场得分 | 种子对簇95%区间 |
+| ----------------- | -----: | --: | --: | --: | -------: | --------------- |
+| 029原网络冠军     |    500 | 328 | 127 |  45 |    0.701 | [0.667, 0.734]  |
+| 旧9001（017底座） |    200 | 142 |  45 |  13 |    0.743 | [0.690, 0.795]  |
+
+冠军种子4217400000–4217400249，reason为前100个至4217400099；对内交换阵营，胜1/平0.5/负0每场得分与置信区间按独立种子对簇重算。与旧017对手的历史胜率不直接比较，也不把本批开发结果称为独立棋力验收。原始[冻结计划](evaluation/guanzero-1356440-development-v4-plan.json)、[029完整报告](evaluation/guanzero-1356440-development-v4-champion.json)、[旧reason完整报告](evaluation/guanzero-1356440-development-v4-reason.json)保留原始字节和逐场结果。实际reason统计（ms为毫秒，CPU墙钟受全机负载影响，不是平板性能测试）：
+
+```json
+{
+  "decisions": 87033,
+  "forced": 25887,
+  "baseOnly": 45774,
+  "midgame": 10944,
+  "endgame": 4428,
+  "minWorldsFallback": 10,
+  "budgetFallback": 6,
+  "knownCardsFallback": 0,
+  "changedFromChampion": 2659,
+  "inferences": 4758332,
+  "searchMs": 6503354.408200003,
+  "solverDeadlineCapped": 16,
+  "maxSearchMs": 50004.09149999998,
+  "searchesOver3s": 220,
+  "searchesOver10s": 66,
+  "searchesOver30s": 20
+}
+```
+
+发布归档056无胜率门槛，计划、两份报告、原生/WASM、Release贯通同一SHA。Chrome WASM16局面/49数值最大绝对误差7.152557373046875e-7、动作不一致0；Node501通过/36跳过、相关Python9项、格式/构建及本地真实菜单默认通过。当前底座defaultId=029、实际defaultChoice=029，GuanZero只轮换其自身菜单项。本批冻结时训练处于原配方续训中，截止为周五12:00。实际部署另见[发布回执](evaluation/web-model-056.json)。
