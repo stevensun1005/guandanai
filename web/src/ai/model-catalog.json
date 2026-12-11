@@ -1094,6 +1094,25 @@
         "step": 1356440,
         "registeredAt": "2026-12-10T14:56:33.942Z"
       }
+    },
+    {
+      "id": "057",
+      "file": "bot-057.onnx",
+      "sha256": "ce09cc111c57179824fc2eb95b2705de0ff334cfad94284a5245a1a693b2b481",
+      "bytes": 6346014,
+      "url": "https://github.com/stevensun1005/guandanai/releases/download/web-model-057/bot-057.onnx",
+      "config": {
+        "stateFeatures": 513,
+        "actionFeatures": 54,
+        "history": "guanzero-v1"
+      },
+      "source": {
+        "run": "guanzero-adp-io48",
+        "version": "model-000001395763",
+        "status": "experimental-not-heldout-accepted",
+        "step": 1395763,
+        "registeredAt": "2026-12-11T03:03:49.116Z"
+      }
     }
   ],
   "selection": {
